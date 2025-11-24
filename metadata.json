@@ -1,0 +1,5 @@
+{
+  "name": "ATRV - Assistente Veterinário",
+  "description": "Assistente de Triagem e Referência Veterinária. Avaliação de risco baseada em IA para cães e gatos com diagnóstico diferencial e classificação de urgência.",
+  "requestFramePermissions": []
+}
